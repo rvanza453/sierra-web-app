@@ -1,0 +1,39 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../../app/Modules/**/Views/*.blade.php';
+
+@theme {
+    --font-sans: 'Plus Jakarta Sans', ui-sans-serif, system-ui, -apple-system, sans-serif;
+    --color-utm-blue: #004aab;
+    --color-utm-blue-dark: #003985;
+    --color-utm-gold: #EAB308;
+}
+
+@layer base {
+    body {
+        background-color: #F8FAFC;
+        color: #0F172A;
+        font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+    }
+
+    input[type="text"],
+    input[type="email"],
+    input[type="password"],
+    input[type="number"],
+    input[type="url"],
+    input[type="search"],
+    input[type="datetime-local"],
+    select,
+    textarea {
+        transition: border-color 150ms ease, box-shadow 150ms ease, background-color 150ms ease;
+    }
+}
+
+.card-surface {
+    background-color: #FFFFFF;
+    border: 1px solid #E2E8F0;
+    border-radius: 1rem;
+    box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04), 0 6px 20px rgba(15, 23, 42, 0.025);
+}
